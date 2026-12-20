@@ -8,6 +8,12 @@ The Route to Help looks at the path a person has to follow between having a need
 
 **[Open The Route to Help (Google AI Studio)](https://ai.studio/apps/2dfacaf1-90b8-4688-a06b-53f4d3b26596?fullscreenApplet=true)**
 
+## Read the manuscript
+
+**[The Route to Help: full manuscript (PDF, 104 pages)](docs/The-Route-to-Help-Manuscript.pdf)**
+
+The PDF opens right in GitHub's viewer. To save it for any PDF reader, open it and use the **Download raw file** button (the down-arrow icon at the top right of the file view), or grab it directly: [download PDF](https://github.com/mcochranca-code/the-route-to-help/raw/main/docs/The-Route-to-Help-Manuscript.pdf).
+
 ## Why it matters
 
 In Stanislaus County's 2025 Point-in-Time count (2,086 people), surveyed adults named transportation (15%), not knowing where to go for help (12%), and being placed on a waitlist and never contacted (11%) among their obstacles (Stanislaus Community System of Care, 2025). Those are navigation problems, not only capacity problems.
